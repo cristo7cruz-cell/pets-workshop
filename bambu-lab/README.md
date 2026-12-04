@@ -28,8 +28,7 @@ la temperatura correcta y el proceso pone la calidad.
 | **Tapa** con logo o letras | **03 Tapa con Logo 0.12** | PLA (2 colores con el AMS) |
 | Caja con logo **grabado en los lados** | **04 Laterales con Logo 0.08** | PLA o PETG |
 | Pieza que aguante peso o golpes | **05 Resistente 0.20 - Funcional** | **PETG** (Elegoo Rapid / Genérico / Bambu HF) |
-| **Pantalla de lámpara** de una sola pared (forma de jarrón) | **06 Lampara Jarron - Pantalla** | **PETG Rapido - Elegoo Rapid y HF** | 250 / 250 °C | 75 / 70 °C | **20 mm³/s** | 20–50 % | 20 % |
-| **PETG Translucido - Lamparas** |
+| **Pantalla de lámpara** de una sola pared (forma de jarrón) | **06 Lampara Jarron - Pantalla** | **PETG Translucido - Lamparas** |
 | **Lámpara** con formas o piezas cerradas | **07 Lampara Difusa - 2 Paredes** | **PETG Translucido - Lamparas** |
 | Pieza **transparente** sólida | **08 Transparente Solida 0.20** | **PETG Translucido** o **PLA Translucido** |
 | Miniatura con boquilla normal | **09 Miniatura 0.08 (boquilla 0.4)** | **PLA Bambu Matte - Porcelana** (gris) |
@@ -37,6 +36,8 @@ la temperatura correcta y el proceso pone la calidad.
 | Pieza chica con mucho detalle | **11 Detalle 0.10 (boquilla 0.2)** | **… (boquilla 0.2)** |
 | Pieza flexible | **12 TPU Flexible 0.20** | **TPU 95A - Solo Ext** |
 | **Pieza grande que tiene que salir rápido** (cajas, organizadores) | **13 Rapido 0.24 - Pieza Grande** | **PETG Rapido - Elegoo Rapid y HF** (o tu PLA) |
+| **Esferas planas / medallones** con acabado porcelana (boquilla 0.2) | **14 Esferas Planas Porcelana 0.08 (boquilla 0.2)** | **PLA Bambu Matte (boquilla 0.2)** o **PLA Generico (boquilla 0.2)** |
+| **Esferas planas en Silk**, brillantes también arriba (boquilla 0.2) | **15 Esferas Planas Silk Brillo 0.08 (boquilla 0.2)** | **PLA Silk Dorado (boquilla 0.2)** |
 
 ---
 
@@ -68,6 +69,8 @@ alrededor de un tercio del tiempo. Úsalo con PETG o PLA **de alta velocidad**: 
 | **11 Detalle 0.10 (boquilla 0.2)** | 0.10 | 3 | 15 % | 40 mm/s | Solo con boquilla 0.2 |
 | **12 TPU Flexible 0.20** | 0.20 | 3 | 15 % | 25 mm/s | Sin planchado, sin bufanda, sin borde |
 | **13 Rapido 0.24 - Pieza Grande** | 0.24 | 2 | 10 % cuadrícula | 150 mm/s | **Sin planchado**; velocidades rápidas de Bambu; mantiene la costura bufanda |
+| **14 Esferas Planas Porcelana 0.08 (boquilla 0.2)** | 0.08 | 3 | 15 % | 35 mm/s | Planchado fino 0.06 mm; **sin soportes**; purga en el relleno (ver sección 11) |
+| **15 Esferas Planas Silk Brillo 0.08 (boquilla 0.2)** | 0.08 | 3 | 15 % | 30 mm/s | Planchado suave **solo en la cara de arriba**, para que el Silk brille arriba también |
 
 Todos usan pared externa **precisa**, paredes **Arachne** (excepto 05), compensación de pata de
 elefante de **0.15 mm** y borde automático. Los soportes van **apagados**, menos en las miniaturas:
@@ -97,6 +100,7 @@ actívalos por pieza (tipo **Árbol auto**).
 | **PLA Bambu Matte (boquilla 0.2)** | 220 / 220 °C | 60 / 55 °C | 2 mm³/s | 100 % | 50 % |
 | **PLA Generico (boquilla 0.2)** | 215 / 210 °C | 60 / 55 °C | 1.6 mm³/s | 100 % | 50 % |
 | **PETG Generico (boquilla 0.2)** | 245 / 240 °C | 75 / 70 °C | 1 mm³/s | 15–40 % | 20 % |
+| **PLA Silk Dorado (boquilla 0.2)** | 230 / 225 °C | 60 / 55 °C | 1.5 mm³/s | 100 % | 30 % |
 
 **Por qué estos valores:**
 - **Flujo máximo bajo:** frena la impresora para que cada capa se asiente bien. Es el ajuste que más
@@ -177,7 +181,7 @@ grupo **Costura**. En español Bambu Studio la llama a veces "costura de **cicat
      cámbialo primero por otro.
 2. **Archivo → Importar → Importar configuraciones** → carpeta `process` → **Ctrl + A** → **Abrir**.
 3. Repite con la carpeta `filament`.
-4. Deben quedar **13 procesos** (01–13) y **19 filamentos** en **Ajustes de usuario**.
+4. Deben quedar **15 procesos** (01–15) y **20 filamentos** en **Ajustes de usuario**.
    Los de **boquilla 0.2** solo se ven cuando eliges la impresora con **boquilla 0.2**.
 5. Se suben solos a tu cuenta de **Bambu Cloud**.
 
@@ -263,3 +267,38 @@ Fíjate en **el detalle más pequeño**, no en la escala:
 - **Filamentos con carbono, madera o glow:** solo con boquilla de **acero endurecido**.
 - **AMS:** no mezcles PLA y PETG en la misma pieza (solo como interfaz de soportes).
   Si cambias de un color oscuro a uno claro, sube los **volúmenes de purga** a ×1.2–1.5.
+
+---
+
+## 11. Esferas planas (medallones, esferas navideñas planas) con boquilla 0.2
+
+Piezas planas por detrás y con el frente decorado. Lo que se ve es **la cara de arriba**, así que el
+planchado hace casi todo el trabajo.
+
+**Cuál elegir:**
+- **Acabado porcelana** (liso y mate): **14 Esferas Planas Porcelana 0.08** + **PLA Bambu Matte (boquilla 0.2)**.
+  Plancha **todas** las caras de arriba, también las de los relieves.
+- **Silk brillante arriba y a los lados:** **15 Esferas Planas Silk Brillo 0.08** + **PLA Silk Dorado (boquilla 0.2)**.
+  Plancha solo la cara más alta, con poco flujo y despacio, para que quede lisa sin perder el brillo.
+  Si aun así la ves opaca, en esa pieza pon *Alisado → Tipo de planchado → Sin planchado*: el Silk
+  impreso lento (30 mm/s) brilla solo.
+
+**Por qué 0.08 y no 0.02:** con boquilla 0.2 la capa más fina que funciona bien es 0.06 mm. Con 0.02
+la boquilla tapa y el tiempo se multiplica. En una pieza plana la altura de capa casi no se nota; el
+planchado (líneas a 0.06 mm) es lo que deja la cara de arriba como porcelana.
+
+**Sin soportes:** acuesta la pieza **con la cara plana sobre la cama** y el relieve hacia arriba. Así no
+necesita soportes y los dos ajustes ya los traen apagados.
+
+**Menos purga cuando usas varios colores (AMS):**
+1. Ya vienen con **Purgar en el relleno de los objetos** activado: parte del color que se tira se usa
+   para el relleno de adentro, que no se ve. Funciona mejor si la pieza tiene al menos 2–3 mm de grosor.
+2. Baja el multiplicador de purga: en la barra de filamentos, botón **Volúmenes de limpieza**
+   → **Multiplicador** → **0.7–0.8**. Si al cambiar de oscuro a claro se ve el color anterior, súbelo a 1.0.
+3. **Cambia de color por capas, no en la misma capa:** si el fondo es de un color y el relieve de otro,
+   la AMS cambia una sola vez. Si pintas colores en la misma capa, cambia en cada capa y la purga se
+   multiplica.
+4. **Imprime varias esferas en la misma placa:** la purga es por cambio de color, no por pieza. Diez
+   esferas gastan casi la misma purga que una.
+5. Deja la **Torre Principal** activada: en la P1S con AMS limpia la boquilla y evita manchas de color.
+
