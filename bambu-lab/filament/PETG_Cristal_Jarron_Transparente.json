@@ -1,0 +1,63 @@
+{
+    "type": "filament",
+    "name": "PETG Cristal - Jarron Transparente",
+    "inherits": "Bambu PETG Translucent @BBL X1C",
+    "from": "User",
+    "instantiation": "true",
+    "version": "02.09.00.74",
+    "filament_settings_id": [
+        "PETG Cristal - Jarron Transparente"
+    ],
+    "compatible_printers": [
+        "Bambu Lab P1S 0.4 nozzle"
+    ],
+    "nozzle_temperature": [
+        "255",
+        "255"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "255",
+        "255"
+    ],
+    "textured_plate_temp": [
+        "70"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "75"
+    ],
+    "hot_plate_temp": [
+        "70"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "75"
+    ],
+    "filament_max_volumetric_speed": [
+        "6",
+        "6"
+    ],
+    "fan_min_speed": [
+        "10"
+    ],
+    "fan_max_speed": [
+        "25"
+    ],
+    "overhang_fan_speed": [
+        "60"
+    ],
+    "close_fan_the_first_x_layers": [
+        "3"
+    ],
+    "slow_down_layer_time": [
+        "6"
+    ],
+    "ironing_fan_speed": "20",
+    "filament_scarf_seam_type": [
+        "none"
+    ],
+    "filament_scarf_height": [
+        "10%"
+    ],
+    "filament_scarf_length": [
+        "15"
+    ]
+}

@@ -37,6 +37,7 @@ la temperatura correcta y el proceso pone la calidad.
 | Pieza flexible | **12 TPU Flexible 0.20** | **TPU 95A - Solo Ext** |
 | **Pieza grande que tiene que salir rápido** (cajas, organizadores) | **13 Rapido 0.24 - Pieza Grande** | **PETG Rapido - Elegoo Rapid y HF** (o tu PLA) |
 | **Esferas planas / medallones** con acabado porcelana (boquilla 0.2) | **14 Esferas Planas Porcelana 0.08 (boquilla 0.2)** | **PLA Bambu Matte (boquilla 0.2)** o **PLA Generico (boquilla 0.2)** |
+| **Vaso o pantalla tipo cristal**, con líneas finas visibles | **16 Cristal Jarron 0.28 - Lineas Visibles** | **PETG Cristal - Jarron Transparente** |
 | **Esferas planas en Silk**, brillantes también arriba (boquilla 0.2) | **15 Esferas Planas Silk Brillo 0.08 (boquilla 0.2)** | **PLA Silk Dorado (boquilla 0.2)** |
 
 ---
@@ -137,6 +138,21 @@ actívalos por pieza (tipo **Árbol auto**).
 
 ---
 
+### Efecto cristal con líneas visibles (el de los videos "no-planar")
+
+Proceso **16 Cristal Jarron 0.28 - Lineas Visibles** + filamento **PETG Cristal - Jarron Transparente**.
+
+- Una sola pared en espiral, **línea ancha de 0.7 mm** y capa de **0.28 mm**: menos uniones entre capas,
+  así pasa más luz y cada línea se ve como un hilo de vidrio.
+- **255 °C, 25 mm/s y ventilador bajo (10–25 %)**: el plástico se funde completo y queda claro, no lechoso.
+- **Sin costura** (modo jarrón) y sin borde.
+- Usa PETG **transparente** (natural/clear) y **sécalo 65 °C / 6 h**: la humedad lo vuelve opaco y con burbujas.
+- Funciona con modelos tipo vaso/pantalla. Con ondas en la *forma* (como en el video) se ve igual de bonito.
+
+**Las capas onduladas del video no se pueden hacer con Bambu Studio.** Eso es impresión *no planar*:
+la boquilla sube y baja mientras avanza. Bambu Studio solo hace capas planas, y en la P1S la boquilla
+puede chocar con la pieza. Lo de arriba da el mismo aspecto de cristal con líneas finas sin arriesgar la impresora.
+
 ## 4. Para que no se vea "en escalones"
 
 - **Las capas siempre se notan un poco en curvas y en superficies inclinadas.** Es como funcionan
@@ -181,7 +197,7 @@ grupo **Costura**. En español Bambu Studio la llama a veces "costura de **cicat
      cámbialo primero por otro.
 2. **Archivo → Importar → Importar configuraciones** → carpeta `process` → **Ctrl + A** → **Abrir**.
 3. Repite con la carpeta `filament`.
-4. Deben quedar **15 procesos** (01–15) y **20 filamentos** en **Ajustes de usuario**.
+4. Deben quedar **16 procesos** (01–16) y **21 filamentos** en **Ajustes de usuario**.
    Los de **boquilla 0.2** solo se ven cuando eliges la impresora con **boquilla 0.2**.
 5. Se suben solos a tu cuenta de **Bambu Cloud**.
 
